@@ -1,0 +1,49 @@
+
+# ============================================================
+# TRABALHO DE CONCLUSAO DE CURSO - TCC
+# ============================================================
+#
+# Titulo:
+# Desenvolvimento de uma plataforma embarcada para aquisicao
+# e transmissao sem fio de sinais de aceleracao aplicada
+# ao monitoramento de sistemas rotativos.
+#
+# Autor: Jefferson Jese de Arruda Botelho Leles
+# Orientador: Prof. Dr. Alberto Willian Mascarenhas
+# Instituicao: IFMT - Campus Cuiaba - Cel. Octayde Jorge da Silva
+# Curso: Engenharia de Controle e Automacao
+# Ano: 2026
+#
+# ============================================================
+# AMBIENTE DE DESENVOLVIMENTO
+# ============================================================
+#
+# Linguagem: Python 3.12.5
+# IDE: PyCharm
+#
+# Dependencias computacionais da versao academica revisada
+# dos algoritmos Python utilizados no TCC.
+#
+# Algoritmos contemplados:
+#
+# 01 - Caracterizacao dos sinais de aceleracao
+# 02 - Caracterizacao temporal dos registros
+# 03 - Analise espectral por FFT
+# 04 - Estimativa de RPM por Zero Crossing
+# 05 - Estimativa da posicao angular
+#
+# ============================================================
+# INSTALACAO DAS DEPENDENCIAS
+# ============================================================
+#
+# Executar no terminal:
+#
+# python -m pip install -r requirements.txt
+#
+# ============================================================
+# BIBLIOTECAS E VERSOES
+# ============================================================
+
+pandas==3.0.5
+numpy==2.5.2
+matplotlib==3.11.1
